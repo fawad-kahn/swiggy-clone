@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.black-overly {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.image-overly {
+    background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0) 60%, rgba(0, 0, 0, 01));
+}
